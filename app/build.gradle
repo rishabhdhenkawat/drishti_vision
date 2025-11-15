@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace "com.glasssutdio.wear"
+    compileSdk 34   // use 35 only if installed
+    buildToolsVersion "35.0.0"
+    defaultConfig {
+        applicationId "com.glasssutdio.wear"
+        minSdk 24
+        targetSdk 34
+        versionCode 35
+        versionName "1.0.37_20250723"
+        multiDexEnabled true
+	buildToolsVersion "35.0.0"
+    }
+
+    buildTypes {
+        debug { debuggable true; minifyEnabled false }
+        release { minifyEnabled false }
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs    = ['src/main/java']
+            res.srcDirs     = ['src/main/res']
+            assets.srcDirs  = ['src/main/assets']
+            jniLibs.srcDirs = ['src/main/jniLibs']
+        }
+    }
+
+    packagingOptions {
+        resources {
+            excludes += ['META-INF/*','META-INF/INDEX.LIST','META-INF/DEPENDENCIES']
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
+    implementation "androidx.appcompat:appcompat:1.7.0"
+    implementation "com.google.android.material:material:1.12.0"
+    implementation "androidx.constraintlayout:constraintlayout:2.1.4"
+    implementation "androidx.core:core-ktx:1.13.1"
+}

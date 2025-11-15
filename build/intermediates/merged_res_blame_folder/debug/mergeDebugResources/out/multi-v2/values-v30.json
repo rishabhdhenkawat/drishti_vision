@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.glasssutdio.wear-mergeDebugResources-2:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\DrishtiVIsionAPP\\app\\src\\main\\res\\values-v30\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "57",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "378"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "372"
+                    }
+                }
+            ]
+        }
+    ]
+}

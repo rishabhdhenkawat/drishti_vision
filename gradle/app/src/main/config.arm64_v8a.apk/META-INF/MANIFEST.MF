@@ -1,0 +1,47 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: OkLkRfTcXwXXjEpKf40DkXS5piY=
+
+Name: lib/arm64-v8a/libSparkChain.so
+SHA1-Digest: W5VKpOmnw0kKCUaqWvTKrXgdvt8=
+
+Name: lib/arm64-v8a/libaweis_jni.so
+SHA1-Digest: 8vqaVYdKHROZC03ei6nQTnyH1vo=
+
+Name: lib/arm64-v8a/libcbuf.so
+SHA1-Digest: jZIvg7QeruJEW8ifsnaH+tQngR0=
+
+Name: lib/arm64-v8a/libeis_img.so
+SHA1-Digest: ODypYgOvoy9OG6z36Sx1BzMd2yg=
+
+Name: lib/arm64-v8a/libgyro_eis110.so
+SHA1-Digest: iii57O0v2G+TGq5yWSYxt3bYInY=
+
+Name: lib/arm64-v8a/libjl_opus.so
+SHA1-Digest: 3Sz4QxvhpDVO4Fk0iAop9O5byU8=
+
+Name: lib/arm64-v8a/libjl_speex.so
+SHA1-Digest: T/qRQ5NOVyRETIwlTo4QRzyukAY=
+
+Name: lib/arm64-v8a/liblanguage_id_l2c_jni.so
+SHA1-Digest: hZrP3oMM9qfDec6Cr7xlkyonzSs=
+
+Name: lib/arm64-v8a/libmmkv.so
+SHA1-Digest: a4V07kWb1aotc+/0XLR+U5HhR+o=
+
+Name: lib/arm64-v8a/libspark.so
+SHA1-Digest: ixuiaQUhzWoWa15jJvOI8Ak2Z3A=
+
+Name: lib/arm64-v8a/libst_opus.so
+SHA1-Digest: 1kdBpjhrpT9kmvwxm/DRfY/CX4c=
+
+Name: lib/arm64-v8a/libst_speex.so
+SHA1-Digest: MNPYlNoRuG8RS6OCIcHOt27KLlY=
+
+Name: lib/arm64-v8a/libtensorflowlite_jni.so
+SHA1-Digest: +TON5oUwIU7UHmaEs13uISN4Mos=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

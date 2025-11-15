@@ -1,0 +1,870 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.glasssutdio.wear"
+4    platformBuildVersionCode="35"
+5    platformBuildVersionName="15"
+6    android:compileSdkVersion="35"
+7    android:compileSdkVersionCodename="15"
+8    android:versionCode="35"
+9    android:versionName="1.0.37_20250723" >
+10
+11    <uses-sdk
+12        android:minSdkVersion="24"
+13        android:targetSdkVersion="34" />
+14
+15    <uses-feature android:name="android.hardware.camera" />
+15-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:3:5-59
+15-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:3:19-57
+16
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:4:5-80
+17-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:4:22-78
+18    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+18-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:5:5-78
+18-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:5:22-76
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+19-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:6:5-78
+19-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:6:22-76
+20    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+20-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:7:5-78
+20-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:7:22-76
+21    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+21-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:8:5-75
+21-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:8:22-73
+22    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+22-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:9:5-75
+22-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:9:22-73
+23    <uses-permission android:name="android.permission.INTERNET" />
+23-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:10:5-66
+23-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:10:22-64
+24    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+24-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:11:5-75
+24-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:11:22-73
+25    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+25-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:12:5-72
+25-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:12:22-70
+26    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+26-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:13:5-77
+26-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:13:22-75
+27    <uses-permission android:name="android.permission.BLUETOOTH" />
+27-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:14:5-67
+27-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:14:22-65
+28    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+28-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:15:5-73
+28-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:15:22-71
+29    <uses-permission android:name="android.permission.CAMERA" />
+29-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:16:5-64
+29-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:16:22-62
+30    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+30-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:17:5-76
+30-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:17:22-74
+31    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+31-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:18:5-80
+31-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:18:22-78
+32    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+32-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:19:5-79
+32-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:19:22-77
+33    <uses-permission android:name="android.permission.WAKE_LOCK" />
+33-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:20:5-67
+33-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:20:22-65
+34    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+34-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:21:5-70
+34-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:21:22-68
+35    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+35-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:22:5-94
+35-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:22:22-92
+36    <uses-permission
+36-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:5-124
+37        android:name="android.permission.NEARBY_WIFI_DEVICES"
+37-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:22-75
+38        android:usesPermissionFlags="neverForLocation" />
+38-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:76-122
+39
+40    <uses-feature
+40-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:5-88
+41        android:name="android.hardware.wifi.direct"
+41-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:19-62
+42        android:required="true" />
+42-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:63-86
+43
+44    <meta-data
+44-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:5-71
+45        android:name="android.max_aspect"
+45-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:16-49
+46        android:value="2.1" />
+46-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:50-69
+47
+48    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+48-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:26:5-76
+48-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:26:22-74
+49
+50    <permission
+50-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:5-131
+51        android:name="com.glasssutdio.wear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+51-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:17-93
+52        android:protectionLevel="signature" />
+52-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:94-129
+53
+54    <uses-permission android:name="com.glasssutdio.wear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+54-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:28:5-100
+54-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:28:22-98
+55    <uses-permission android:name="com.android.vending.CHECK_LICENSE" />
+55-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:138:5-72
+55-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:138:22-70
+56
+57    <application
+57-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:5-137:19
+58        android:name="com.glasssutdio.wear.GlassApplication"
+58-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:316-368
+59        android:allowBackup="true"
+59-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:18-44
+60        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+60-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:45-113
+61        android:dataExtractionRules="@xml/data_extraction_rules"
+61-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:114-170
+62        android:debuggable="true"
+63        android:extractNativeLibs="false"
+63-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:171-204
+64        android:fullBackupContent="@xml/backup_rules"
+64-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:205-250
+65        android:icon="@mipmap/app_icon"
+65-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:251-282
+66        android:label="@string/app_name"
+66-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:283-315
+67        android:networkSecurityConfig="@xml/network_security_config"
+67-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:369-429
+68        android:requestLegacyExternalStorage="true"
+68-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:430-473
+69        android:roundIcon="@mipmap/ic_launcher_round"
+69-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:474-519
+70        android:supportsRtl="true"
+70-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:520-546
+71        android:theme="@style/Theme.GlassStudio"
+71-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:547-587
+72        android:usesCleartextTraffic="true" >
+72-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:588-623
+73        <activity
+73-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:9-147
+74            android:name="com.glasssutdio.wear.home.activity.VolumeActivity"
+74-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:44-108
+75            android:exported="false"
+75-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:19-43
+76            android:screenOrientation="portrait" />
+76-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:109-145
+77        <activity
+77-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:9-151
+78            android:name="com.glasssutdio.wear.home.activity.AILanguageActivity"
+78-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:44-112
+79            android:exported="false"
+79-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:19-43
+80            android:screenOrientation="portrait" />
+80-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:113-149
+81        <activity
+81-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:9-143
+82            android:name="com.glasssutdio.wear.home.album.DebugActivity"
+82-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:44-104
+83            android:exported="false"
+83-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:19-43
+84            android:screenOrientation="portrait" />
+84-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:105-141
+85        <activity
+85-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:9-147
+86            android:name="com.glasssutdio.wear.ai.AiShowImageDetailActivity"
+86-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:44-108
+87            android:exported="false"
+87-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:19-43
+88            android:screenOrientation="portrait" />
+88-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:109-145
+89        <activity
+89-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:9-147
+90            android:name="com.glasssutdio.wear.home.album.EditAlbumActivity"
+90-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:44-108
+91            android:exported="false"
+91-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:19-43
+92            android:screenOrientation="portrait" />
+92-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:109-145
+93        <activity
+93-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:9-152
+94            android:name="com.glasssutdio.wear.home.activity.AiTranslateActivity"
+94-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:44-113
+95            android:exported="false"
+95-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:19-43
+96            android:screenOrientation="portrait" />
+96-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:114-150
+97        <activity
+97-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:9-158
+98            android:name="com.glasssutdio.wear.home.activity.TranslateListenerActivity"
+98-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:44-119
+99            android:exported="false"
+99-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:19-43
+100            android:screenOrientation="portrait" />
+100-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:120-156
+101        <activity
+101-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:9-158
+102            android:name="com.glasssutdio.wear.home.activity.TranslateOneToOneActivity"
+102-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:44-119
+103            android:exported="false"
+103-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:19-43
+104            android:screenOrientation="portrait" />
+104-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:120-156
+105        <activity
+105-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:9-163
+106            android:name="com.glasssutdio.wear.home.activity.TranslateHistoryDetailActivity"
+106-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:44-124
+107            android:exported="false"
+107-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:19-43
+108            android:screenOrientation="portrait" />
+108-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:125-161
+109        <activity
+109-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:9-157
+110            android:name="com.glasssutdio.wear.home.activity.TranslateHistoryActivity"
+110-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:44-118
+111            android:exported="false"
+111-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:19-43
+112            android:screenOrientation="portrait" />
+112-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:119-155
+113        <activity
+113-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:9-148
+114            android:name="com.glasssutdio.wear.ble.connect.BindGuideActivity"
+114-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:44-109
+115            android:exported="false"
+115-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:19-43
+116            android:screenOrientation="portrait" />
+116-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:110-146
+117        <activity
+117-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:9-153
+118            android:name="com.glasssutdio.wear.home.album.ShowMediaDetailActivity"
+118-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:44-114
+119            android:exported="false"
+119-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:19-43
+120            android:screenOrientation="portrait" />
+120-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:115-151
+121
+122        <meta-data
+122-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:9-71
+123            android:name="ScopedStorage"
+123-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:20-48
+124            android:value="true" />
+124-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:49-69
+125
+126        <activity
+126-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:9-149
+127            android:name="com.glasssutdio.wear.ble.connect.DeviceBindActivity"
+127-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:44-110
+128            android:exported="false"
+128-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:19-43
+129            android:screenOrientation="portrait" />
+129-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:111-147
+130        <activity
+130-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:9-138
+131            android:name="com.glasssutdio.wear.ble.WelcomeActivity"
+131-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:44-99
+132            android:exported="false"
+132-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:19-43
+133            android:screenOrientation="portrait" />
+133-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:100-136
+134        <activity
+134-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:9-146
+135            android:name="com.glasssutdio.wear.setting.WiFiConnectActivity"
+135-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:44-107
+136            android:exported="false"
+136-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:19-43
+137            android:screenOrientation="portrait" />
+137-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:108-144
+138        <activity
+138-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:9-108
+139            android:name="com.glasssutdio.wear.home.NotificationsActivity"
+139-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:44-106
+140            android:exported="false" />
+140-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:19-43
+141        <activity
+141-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:9-143
+142            android:name="com.glasssutdio.wear.setting.WebStartActivity"
+142-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:44-104
+143            android:exported="false"
+143-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:19-43
+144            android:screenOrientation="portrait" />
+144-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:105-141
+145        <activity
+145-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:9-146
+146            android:name="com.glasssutdio.wear.setting.DeviceAboutActivity"
+146-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:44-107
+147            android:exported="false"
+147-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:19-43
+148            android:screenOrientation="portrait" />
+148-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:108-144
+149        <activity
+149-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:9-149
+150            android:name="com.glasssutdio.wear.setting.GuideBgSettingActivity"
+150-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:44-110
+151            android:exported="false"
+151-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:19-43
+152            android:screenOrientation="portrait" />
+152-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:111-147
+153        <activity
+153-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:9-146
+154            android:name="com.glasssutdio.wear.setting.VideoLengthActivity"
+154-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:44-107
+155            android:exported="false"
+155-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:19-43
+156            android:screenOrientation="portrait" />
+156-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:108-144
+157        <activity
+157-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:9-143
+158            android:name="com.glasssutdio.wear.setting.ScorpionActivity"
+158-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:44-104
+159            android:exported="false"
+159-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:19-43
+160            android:screenOrientation="portrait" />
+160-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:105-141
+161        <activity
+161-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:9-140
+162            android:name="com.glasssutdio.wear.setting.VoiceActivity"
+162-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:44-101
+163            android:exported="false"
+163-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:19-43
+164            android:screenOrientation="portrait" />
+164-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:102-138
+165        <activity
+165-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:9-147
+166            android:name="com.glasssutdio.wear.setting.GlassGestureActivity"
+166-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:44-108
+167            android:exported="false"
+167-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:19-43
+168            android:screenOrientation="portrait" />
+168-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:109-145
+169        <activity
+169-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:9-166
+170            android:name="com.glasssutdio.wear.ota.OTAActivity"
+170-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:76-127
+171            android:exported="false"
+171-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:19-43
+172            android:launchMode="singleTask"
+172-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:44-75
+173            android:screenOrientation="portrait" />
+173-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:128-164
+174        <activity
+174-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:9-142
+175            android:name="com.glasssutdio.wear.setting.RestartActivity"
+175-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:44-103
+176            android:exported="false"
+176-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:19-43
+177            android:screenOrientation="portrait" />
+177-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:104-140
+178        <activity
+178-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:9-147
+179            android:name="com.glasssutdio.wear.setting.GlassSettingActivity"
+179-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:44-108
+180            android:exported="false"
+180-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:19-43
+181            android:screenOrientation="portrait" />
+181-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:109-145
+182        <activity
+182-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:9-144
+183            android:name="com.glasssutdio.wear.setting.YourGlassActivity"
+183-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:44-105
+184            android:exported="false"
+184-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:19-43
+185            android:screenOrientation="portrait" />
+185-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:106-142
+186        <activity
+186-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:9-144
+187            android:name="com.glasssutdio.wear.manager.GlassBaseActivity"
+187-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:44-105
+188            android:exported="false"
+188-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:19-43
+189            android:screenOrientation="portrait" />
+189-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:106-142
+190        <activity
+190-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:9-146
+191            android:name="com.glasssutdio.wear.manager.BaseSettingActivity"
+191-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:44-107
+192            android:exported="false"
+192-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:19-43
+193            android:screenOrientation="portrait" />
+193-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:108-144
+194        <activity
+194-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:9-150
+195            android:name="com.glasssutdio.wear.home.activity.UserGuideActivity"
+195-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:44-111
+196            android:exported="false"
+196-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:19-43
+197            android:screenOrientation="portrait" />
+197-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:112-148
+198        <activity
+198-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:9-148
+199            android:name="com.glasssutdio.wear.home.activity.AIGuideActivity"
+199-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:44-109
+200            android:exported="false"
+200-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:19-43
+201            android:screenOrientation="portrait" />
+201-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:110-146
+202        <activity
+202-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:9-152
+203            android:name="com.glasssutdio.wear.home.activity.AIGuideNextActivity"
+203-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:44-113
+204            android:exported="false"
+204-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:19-43
+205            android:screenOrientation="portrait" />
+205-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:114-150
+206        <activity
+206-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:9-149
+207            android:name="com.glasssutdio.wear.home.activity.AIHelperActivity"
+207-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:44-110
+208            android:exported="false"
+208-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:19-43
+209            android:screenOrientation="portrait" />
+209-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:111-147
+210        <activity
+210-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:9-138
+211            android:name="com.glasssutdio.wear.setting.WebActivity"
+211-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:44-99
+212            android:exported="false"
+212-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:19-43
+213            android:screenOrientation="portrait" />
+213-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:100-136
+214        <activity
+214-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:9-149
+215            android:name="com.glasssutdio.wear.home.activity.AIWakeUpActivity"
+215-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:44-110
+216            android:exported="false"
+216-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:19-43
+217            android:screenOrientation="portrait" />
+217-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:111-147
+218        <activity
+218-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:9-150
+219            android:name="com.glasssutdio.wear.home.activity.AIAbilityActivity"
+219-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:44-111
+220            android:exported="false"
+220-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:19-43
+221            android:screenOrientation="portrait" />
+221-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:112-148
+222        <activity
+222-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:9-155
+223            android:name="com.glasssutdio.wear.home.activity.AIModelAbilityActivity"
+223-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:44-116
+224            android:exported="false"
+224-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:19-43
+225            android:screenOrientation="portrait" />
+225-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:117-153
+226        <activity
+226-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:9-148
+227            android:name="com.glasssutdio.wear.setting.RecordSettingActivity"
+227-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:44-109
+228            android:exported="false"
+228-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:19-43
+229            android:screenOrientation="portrait" />
+229-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:110-146
+230        <activity
+230-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:9-156
+231            android:name="com.glasssutdio.wear.home.activity.UserSplashGuideActivity"
+231-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:44-117
+232            android:exported="false"
+232-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:19-43
+233            android:screenOrientation="portrait" />
+233-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:118-154
+234        <activity
+234-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:9-153
+235            android:name="com.glasssutdio.wear.home.activity.EditUserInfoActivity"
+235-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:44-114
+236            android:exported="false"
+236-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:19-43
+237            android:screenOrientation="portrait" />
+237-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:115-151
+238        <activity
+238-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:9-154
+239            android:name="com.glasssutdio.wear.home.activity.AccountSafetyActivity"
+239-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:44-115
+240            android:exported="false"
+240-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:19-43
+241            android:screenOrientation="portrait" />
+241-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:116-152
+242        <activity
+242-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:9-152
+243            android:name="com.glasssutdio.wear.home.activity.ModifyPhoneActivity"
+243-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:44-113
+244            android:exported="false"
+244-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:19-43
+245            android:screenOrientation="portrait" />
+245-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:114-150
+246        <activity
+246-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:9-152
+247            android:name="com.glasssutdio.wear.home.activity.SetPasswordActivity"
+247-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:44-113
+248            android:exported="false"
+248-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:19-43
+249            android:screenOrientation="portrait" />
+249-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:114-150
+250        <activity
+250-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:9-159
+251            android:name="com.glasssutdio.wear.home.activity.SetPasswordConfirmActivity"
+251-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:44-120
+252            android:exported="false"
+252-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:19-43
+253            android:screenOrientation="portrait" />
+253-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:121-157
+254        <activity
+254-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:9-154
+255            android:name="com.glasssutdio.wear.home.activity.SafetySettingActivity"
+255-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:44-115
+256            android:exported="false"
+256-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:19-43
+257            android:screenOrientation="portrait" />
+257-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:116-152
+258        <activity
+258-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:9-154
+259            android:name="com.glasssutdio.wear.home.activity.AccountLogoffActivity"
+259-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:44-115
+260            android:exported="false"
+260-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:19-43
+261            android:screenOrientation="portrait" />
+261-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:116-152
+262        <activity
+262-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:9-151
+263            android:name="com.glasssutdio.wear.home.activity.LogoffTypeActivity"
+263-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:44-112
+264            android:exported="false"
+264-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:19-43
+265            android:screenOrientation="portrait" />
+265-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:113-149
+266        <activity
+266-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:9-153
+267            android:name="com.glasssutdio.wear.home.activity.LogoffByCodeActivity"
+267-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:44-114
+268            android:exported="false"
+268-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:19-43
+269            android:screenOrientation="portrait" />
+269-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:115-151
+270        <activity
+270-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:9-157
+271            android:name="com.glasssutdio.wear.home.activity.LogoffByPasswordActivity"
+271-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:44-118
+272            android:exported="false"
+272-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:19-43
+273            android:screenOrientation="portrait" />
+273-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:119-155
+274        <activity
+274-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:9-146
+275            android:name="com.glasssutdio.wear.home.activity.AboutActivity"
+275-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:44-107
+276            android:exported="false"
+276-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:19-43
+277            android:screenOrientation="portrait" />
+277-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:108-144
+278        <activity
+278-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:9-270
+279            android:name="com.glasssutdio.wear.home.activity.FeedbackActivity"
+279-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:165-231
+280            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+280-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:19-139
+281            android:exported="false"
+281-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:140-164
+282            android:screenOrientation="portrait" />
+282-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:232-268
+283        <activity
+283-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:9-277
+284            android:name="com.glasssutdio.wear.home.activity.FeedbackPrepareActivity"
+284-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:165-238
+285            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+285-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:19-139
+286            android:exported="false"
+286-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:140-164
+287            android:screenOrientation="portrait" />
+287-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:239-275
+288        <activity
+288-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:9-280
+289            android:name="com.glasssutdio.wear.home.activity.FeedbackSelectTypeActivity"
+289-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:165-241
+290            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+290-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:19-139
+291            android:exported="false"
+291-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:140-164
+292            android:screenOrientation="portrait" />
+292-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:242-278
+293        <activity
+293-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:9-267
+294            android:name="com.glasssutdio.wear.home.activity.LoginActivity"
+294-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:165-228
+295            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+295-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:19-139
+296            android:exported="false"
+296-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:140-164
+297            android:screenOrientation="portrait" />
+297-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:229-265
+298        <activity
+298-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:9-277
+299            android:name="com.glasssutdio.wear.home.activity.CompleteProfileActivity"
+299-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:165-238
+300            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+300-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:19-139
+301            android:exported="false"
+301-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:140-164
+302            android:screenOrientation="portrait" />
+302-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:239-275
+303        <activity
+303-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:9-276
+304            android:name="com.glasssutdio.wear.home.activity.ForgetPasswordActivity"
+304-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:165-237
+305            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+305-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:19-139
+306            android:exported="false"
+306-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:140-164
+307            android:screenOrientation="portrait" />
+307-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:238-274
+308        <activity
+308-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:9-120
+309            android:name="com.glasssutdio.wear.home.activity.TestActivity"
+309-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:19-81
+310            android:screenOrientation="portrait" />
+310-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:82-118
+311        <activity
+311-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:9-155
+312            android:name="com.glasssutdio.wear.home.activity.VersionDownloadActivity"
+312-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:43-116
+313            android:enabled="false"
+313-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:19-42
+314            android:screenOrientation="portrait" />
+314-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:117-153
+315        <activity
+315-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:9-94:20
+316            android:name="com.glasssutdio.wear.home.activity.SplashQcActivity"
+316-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:43-109
+317            android:exported="true"
+317-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:19-42
+318            android:theme="@style/QcSplashTheme" >
+318-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:110-146
+319            <intent-filter>
+319-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:90:13-93:29
+320                <action android:name="android.intent.action.MAIN" />
+320-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:91:17-68
+320-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:91:25-66
+321
+322                <category android:name="android.intent.category.LAUNCHER" />
+322-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:92:17-76
+322-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:92:27-74
+323            </intent-filter>
+324        </activity>
+325        <activity
+325-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:9-161
+326            android:name="com.glasssutdio.wear.MainActivity"
+326-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:74-122
+327            android:enabled="true"
+327-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:19-41
+328            android:launchMode="singleTask"
+328-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:42-73
+329            android:screenOrientation="portrait" />
+329-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:123-159
+330        <activity
+330-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:9-153
+331            android:name="com.glasssutdio.wear.home.activity.AlbumSettingActivity"
+331-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:44-114
+332            android:exported="false"
+332-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:19-43
+333            android:screenOrientation="portrait" />
+333-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:115-151
+334
+335        <provider
+335-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:9-99:20
+336            android:name="androidx.core.content.FileProvider"
+336-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:131-180
+337            android:authorities="com.glasssutdio.wear.provider"
+337-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:19-70
+338            android:exported="false"
+338-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:71-95
+339            android:grantUriPermissions="true" >
+339-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:96-130
+340            <meta-data
+340-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:13-115
+341                android:name="android.support.FILE_PROVIDER_PATHS"
+341-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:24-74
+342                android:resource="@xml/provider_paths" />
+342-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:75-113
+343        </provider>
+344
+345        <service
+345-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:9-104:19
+346            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+346-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:74-152
+347            android:directBootAware="true"
+347-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:18-48
+348            android:exported="false" >
+348-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:49-73
+349            <meta-data
+349-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:13-210
+350                android:name="com.google.firebase.components:com.google.mlkit.nl.languageid.bundled.internal.ThickLanguageIdRegistrar"
+350-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:24-142
+351                android:value="com.google.firebase.components.ComponentRegistrar" />
+351-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:143-208
+352            <meta-data
+352-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:13-197
+353                android:name="com.google.firebase.components:com.google.mlkit.nl.languageid.internal.LanguageIdRegistrar"
+353-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:24-129
+354                android:value="com.google.firebase.components.ComponentRegistrar" />
+354-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:130-195
+355            <meta-data
+355-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:13-195
+356                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+356-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:24-127
+357                android:value="com.google.firebase.components.ComponentRegistrar" />
+357-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:128-193
+358        </service>
+359
+360        <provider
+360-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:9-195
+361            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+361-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:128-193
+362            android:authorities="com.glasssutdio.wear.mlkitinitprovider"
+362-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:19-79
+363            android:exported="false"
+363-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:80-104
+364            android:initOrder="99" />
+364-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:105-127
+365
+366        <activity
+366-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:9-172
+367            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+367-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:44-110
+368            android:exported="false"
+368-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:19-43
+369            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+369-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:111-170
+370
+371        <meta-data
+371-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:9-121
+372            android:name="com.google.android.gms.version"
+372-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:20-65
+373            android:value="@integer/google_play_services_version" />
+373-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:66-119
+374
+375        <provider
+375-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:9-112:20
+376            android:name="androidx.startup.InitializationProvider"
+376-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:104-158
+377            android:authorities="com.glasssutdio.wear.androidx-startup"
+377-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:19-78
+378            android:exported="false" >
+378-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:79-103
+379            <meta-data
+379-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:13-117
+380                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+380-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:24-82
+381                android:value="androidx.startup" />
+381-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:83-115
+382            <meta-data
+382-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:13-120
+383                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+383-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:24-85
+384                android:value="androidx.startup" />
+384-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:86-118
+385            <meta-data
+385-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:13-127
+386                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+386-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:24-92
+387                android:value="androidx.startup" />
+387-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:93-125
+388        </provider>
+389
+390        <service
+390-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:9-137
+391            android:name="androidx.room.MultiInstanceInvalidationService"
+391-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:74-135
+392            android:directBootAware="true"
+392-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:18-48
+393            android:exported="false" />
+393-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:49-73
+394
+395        <receiver
+395-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:9-127:20
+396            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+396-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:98-161
+397            android:directBootAware="false"
+397-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:19-50
+398            android:enabled="true"
+398-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:51-73
+399            android:exported="true"
+399-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:74-97
+400            android:permission="android.permission.DUMP" >
+400-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:162-206
+401            <intent-filter>
+401-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:115:13-117:29
+402                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+402-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:116:17-90
+402-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:116:25-88
+403            </intent-filter>
+404            <intent-filter>
+404-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:118:13-120:29
+405                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+405-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:119:17-84
+405-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:119:25-82
+406            </intent-filter>
+407            <intent-filter>
+407-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:121:13-123:29
+408                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+408-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:122:17-87
+408-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:122:25-85
+409            </intent-filter>
+410            <intent-filter>
+410-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:124:13-126:29
+411                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+411-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:125:17-94
+411-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:125:25-92
+412            </intent-filter>
+413        </receiver>
+414
+415        <service
+415-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:9-130:19
+416            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+416-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:43-133
+417            android:exported="false" >
+417-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:18-42
+418            <meta-data
+418-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:13-123
+419                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+419-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:24-101
+420                android:value="cct" />
+420-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:102-121
+421        </service>
+422        <service
+422-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:9-206
+423            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+423-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:43-147
+424            android:exported="false"
+424-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:18-42
+425            android:permission="android.permission.BIND_JOB_SERVICE" />
+425-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:148-204
+426
+427        <receiver
+427-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:9-165
+428            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+428-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:44-163
+429            android:exported="false" />
+429-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:19-43
+430
+431        <provider
+431-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:9-172
+432            android:name="com.liulishuo.okdownload.OkDownloadProvider"
+432-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:112-170
+433            android:authorities="com.glasssutdio.wear.com.liulishuo.okdownload"
+433-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:19-86
+434            android:exported="false" />
+434-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:87-111
+435
+436        <activity
+436-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:9-100
+437            android:name="com.pairip.licensecheck.LicenseActivity"
+437-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:44-98
+438            android:exported="false" />
+438-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:19-43
+439
+440        <provider
+440-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:9-197
+441            android:name="com.pairip.licensecheck.LicenseContentProvider"
+441-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:134-195
+442            android:authorities="com.glasssutdio.wear.com.pairip.licensecheck.LicenseContentProvider"
+442-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:19-108
+443            android:exported="false" />
+443-->C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:109-133
+444        <!-- Play Store stamp metadata removed for local builds -->
+445    </application>
+446
+447</manifest>

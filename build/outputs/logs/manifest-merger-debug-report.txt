@@ -1,0 +1,1037 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:1-139:12
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:1-139:12
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:1-139:12
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:1-139:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\876c47a1e98bcc654a586ca74f37622c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\49d889fc1887c427715b28b56f4feb01\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\1ad5d81293179a39a17ccecf7df9a6ef\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a3c38f13664bc9bc750bc9b5d2b7c47c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\14159060809ec039e59443717bed714c\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\e0a2065095aec05d83dbd17451a568fe\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a4327bdc8d76c3be0313777fd3f04fea\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\004a91d40ef674e8a9041881d0892bf9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\bc8a089edee3c523a789e6d71136d04a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\43c5a4fd70bc6a275090b15148c5779f\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\507f6aa238e68a2a85a772a54dcaff36\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6cb4f1a4e2d7a49d63eacf3263be1b6d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ed554cf0b5c4e377b6d739ff2bd04a2c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d7e00faa91751a1e8bb5d17313bc3867\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\7da6015f2e315352778965a01ea370c5\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\82b716bb04b409ae7f45c8341828be72\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4f7377295bbe96dcb66ea90750e5c2ab\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4dd976058ab551c98450c68700211767\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8b2ba607ce66d61b3cbac4d59b506a88\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\78b0f2748f1f50d2a51da4a60afe7561\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\3ba994a04d275e1d5e4cca25eff7ee7a\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\274a48a898e1f7a0b6b14a1021807346\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\91c03094d821fa6efa5f7286946c0c9f\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\f7ed8c4f272f7e001688db113230bfba\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\c455e6a7fd52285a19379706d2d16c78\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d45ae0677267ac768e93e67f5707fcb7\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\2f3fe81ab5e048dd94d77025733462ac\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d858d6b81468ab4ca87de4d07abebd23\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\9355af2da181140a0a373d93b30b8786\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\0790d1fa59dc4d92dda0fdfb4cddc757\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\142ac30b886fadd1b7fe0a1c02749f78\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+	android:compileSdkVersionCodename
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:101-139
+	android:versionName
+		INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+	android:compileSdkVersion
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:70-100
+	android:versionCode
+		INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:11-69
+	platformBuildVersionName
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:170-199
+	platformBuildVersionCode
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:2:140-169
+uses-feature#android.hardware.camera
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:3:5-59
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:3:19-57
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:4:5-80
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:4:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:5:5-78
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:6:5-78
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.CHANGE_NETWORK_STATE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:7:5-78
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:8:5-75
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:9:5-75
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:9:22-73
+uses-permission#android.permission.INTERNET
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:10:5-66
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:10:22-64
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:11:5-75
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:11:22-73
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:12:5-72
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:12:22-70
+uses-permission#android.permission.BLUETOOTH_ADVERTISE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:13:5-77
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:13:22-75
+uses-permission#android.permission.BLUETOOTH
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:14:5-67
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:14:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:15:5-73
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:15:22-71
+uses-permission#android.permission.CAMERA
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:16:5-64
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:16:22-62
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:17:5-76
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:17:22-74
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:18:5-80
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:18:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:19:5-79
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:19:22-77
+uses-permission#android.permission.WAKE_LOCK
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:20:5-67
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:20:22-65
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:21:5-70
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:21:22-68
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:22:5-94
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:22:22-92
+uses-permission#android.permission.NEARBY_WIFI_DEVICES
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:5-124
+	android:usesPermissionFlags
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:76-122
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:23:22-75
+uses-feature#android.hardware.wifi.direct
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:5-88
+	android:required
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:63-86
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:24:19-62
+meta-data#android.max_aspect
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:5-71
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:50-69
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:25:16-49
+uses-permission#android.permission.ANSWER_PHONE_CALLS
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:26:5-76
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:26:22-74
+permission#com.glasssutdio.wear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:5-131
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:94-129
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:27:17-93
+uses-permission#com.glasssutdio.wear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:28:5-100
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:28:22-98
+application
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:5-137:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\876c47a1e98bcc654a586ca74f37622c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\876c47a1e98bcc654a586ca74f37622c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:requestLegacyExternalStorage
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:430-473
+	android:extractNativeLibs
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:171-204
+	android:roundIcon
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:474-519
+	android:icon
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:251-282
+	android:networkSecurityConfig
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:369-429
+	android:supportsRtl
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:520-546
+	android:label
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:283-315
+	android:appComponentFactory
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:45-113
+	android:fullBackupContent
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:205-250
+	android:allowBackup
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:18-44
+	android:theme
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:547-587
+	android:dataExtractionRules
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:114-170
+	android:usesCleartextTraffic
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:588-623
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:29:316-368
+activity#com.glasssutdio.wear.home.activity.VolumeActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:9-147
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:109-145
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:30:44-108
+activity#com.glasssutdio.wear.home.activity.AILanguageActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:9-151
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:113-149
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:31:44-112
+activity#com.glasssutdio.wear.home.album.DebugActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:9-143
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:105-141
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:32:44-104
+activity#com.glasssutdio.wear.ai.AiShowImageDetailActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:9-147
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:109-145
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:33:44-108
+activity#com.glasssutdio.wear.home.album.EditAlbumActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:9-147
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:109-145
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:34:44-108
+activity#com.glasssutdio.wear.home.activity.AiTranslateActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:9-152
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:114-150
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:35:44-113
+activity#com.glasssutdio.wear.home.activity.TranslateListenerActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:9-158
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:120-156
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:36:44-119
+activity#com.glasssutdio.wear.home.activity.TranslateOneToOneActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:9-158
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:120-156
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:37:44-119
+activity#com.glasssutdio.wear.home.activity.TranslateHistoryDetailActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:9-163
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:125-161
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:38:44-124
+activity#com.glasssutdio.wear.home.activity.TranslateHistoryActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:9-157
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:119-155
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:39:44-118
+activity#com.glasssutdio.wear.ble.connect.BindGuideActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:9-148
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:110-146
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:40:44-109
+activity#com.glasssutdio.wear.home.album.ShowMediaDetailActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:9-153
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:115-151
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:41:44-114
+meta-data#ScopedStorage
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:9-71
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:49-69
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:42:20-48
+activity#com.glasssutdio.wear.ble.connect.DeviceBindActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:9-149
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:111-147
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:43:44-110
+activity#com.glasssutdio.wear.ble.WelcomeActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:9-138
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:100-136
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:44:44-99
+activity#com.glasssutdio.wear.setting.WiFiConnectActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:9-146
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:108-144
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:45:44-107
+activity#com.glasssutdio.wear.home.NotificationsActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:9-108
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:46:44-106
+activity#com.glasssutdio.wear.setting.WebStartActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:9-143
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:105-141
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:47:44-104
+activity#com.glasssutdio.wear.setting.DeviceAboutActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:9-146
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:108-144
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:48:44-107
+activity#com.glasssutdio.wear.setting.GuideBgSettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:9-149
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:111-147
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:49:44-110
+activity#com.glasssutdio.wear.setting.VideoLengthActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:9-146
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:108-144
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:50:44-107
+activity#com.glasssutdio.wear.setting.ScorpionActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:9-143
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:105-141
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:51:44-104
+activity#com.glasssutdio.wear.setting.VoiceActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:9-140
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:102-138
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:52:44-101
+activity#com.glasssutdio.wear.setting.GlassGestureActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:9-147
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:109-145
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:53:44-108
+activity#com.glasssutdio.wear.ota.OTAActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:9-166
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:128-164
+	android:launchMode
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:44-75
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:54:76-127
+activity#com.glasssutdio.wear.setting.RestartActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:9-142
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:104-140
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:55:44-103
+activity#com.glasssutdio.wear.setting.GlassSettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:9-147
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:109-145
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:56:44-108
+activity#com.glasssutdio.wear.setting.YourGlassActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:9-144
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:106-142
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:57:44-105
+activity#com.glasssutdio.wear.manager.GlassBaseActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:9-144
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:106-142
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:58:44-105
+activity#com.glasssutdio.wear.manager.BaseSettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:9-146
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:108-144
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:59:44-107
+activity#com.glasssutdio.wear.home.activity.UserGuideActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:9-150
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:112-148
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:60:44-111
+activity#com.glasssutdio.wear.home.activity.AIGuideActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:9-148
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:110-146
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:61:44-109
+activity#com.glasssutdio.wear.home.activity.AIGuideNextActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:9-152
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:114-150
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:62:44-113
+activity#com.glasssutdio.wear.home.activity.AIHelperActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:9-149
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:111-147
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:63:44-110
+activity#com.glasssutdio.wear.setting.WebActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:9-138
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:100-136
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:64:44-99
+activity#com.glasssutdio.wear.home.activity.AIWakeUpActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:9-149
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:111-147
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:65:44-110
+activity#com.glasssutdio.wear.home.activity.AIAbilityActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:9-150
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:112-148
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:66:44-111
+activity#com.glasssutdio.wear.home.activity.AIModelAbilityActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:9-155
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:117-153
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:67:44-116
+activity#com.glasssutdio.wear.setting.RecordSettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:9-148
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:110-146
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:68:44-109
+activity#com.glasssutdio.wear.home.activity.UserSplashGuideActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:9-156
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:118-154
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:69:44-117
+activity#com.glasssutdio.wear.home.activity.EditUserInfoActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:9-153
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:115-151
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:70:44-114
+activity#com.glasssutdio.wear.home.activity.AccountSafetyActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:9-154
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:116-152
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:71:44-115
+activity#com.glasssutdio.wear.home.activity.ModifyPhoneActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:9-152
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:114-150
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:72:44-113
+activity#com.glasssutdio.wear.home.activity.SetPasswordActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:9-152
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:114-150
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:73:44-113
+activity#com.glasssutdio.wear.home.activity.SetPasswordConfirmActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:9-159
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:121-157
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:74:44-120
+activity#com.glasssutdio.wear.home.activity.SafetySettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:9-154
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:116-152
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:75:44-115
+activity#com.glasssutdio.wear.home.activity.AccountLogoffActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:9-154
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:116-152
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:76:44-115
+activity#com.glasssutdio.wear.home.activity.LogoffTypeActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:9-151
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:113-149
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:77:44-112
+activity#com.glasssutdio.wear.home.activity.LogoffByCodeActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:9-153
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:115-151
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:78:44-114
+activity#com.glasssutdio.wear.home.activity.LogoffByPasswordActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:9-157
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:119-155
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:79:44-118
+activity#com.glasssutdio.wear.home.activity.AboutActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:9-146
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:108-144
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:80:44-107
+activity#com.glasssutdio.wear.home.activity.FeedbackActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:9-270
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:232-268
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:81:165-231
+activity#com.glasssutdio.wear.home.activity.FeedbackPrepareActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:9-277
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:239-275
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:82:165-238
+activity#com.glasssutdio.wear.home.activity.FeedbackSelectTypeActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:9-280
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:242-278
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:83:165-241
+activity#com.glasssutdio.wear.home.activity.LoginActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:9-267
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:229-265
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:84:165-228
+activity#com.glasssutdio.wear.home.activity.CompleteProfileActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:9-277
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:239-275
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:85:165-238
+activity#com.glasssutdio.wear.home.activity.ForgetPasswordActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:9-276
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:238-274
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:140-164
+	android:configChanges
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:19-139
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:86:165-237
+activity#com.glasssutdio.wear.home.activity.TestActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:9-120
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:82-118
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:87:19-81
+activity#com.glasssutdio.wear.home.activity.VersionDownloadActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:9-155
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:117-153
+	android:enabled
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:19-42
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:88:43-116
+activity#com.glasssutdio.wear.home.activity.SplashQcActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:9-94:20
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:19-42
+	android:theme
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:110-146
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:89:43-109
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:90:13-93:29
+action#android.intent.action.MAIN
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:91:17-68
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:91:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:92:17-76
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:92:27-74
+activity#com.glasssutdio.wear.MainActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:9-161
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:123-159
+	android:enabled
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:19-41
+	android:launchMode
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:42-73
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:95:74-122
+activity#com.glasssutdio.wear.home.activity.AlbumSettingActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:9-153
+	android:screenOrientation
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:115-151
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:96:44-114
+provider#androidx.core.content.FileProvider
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:9-99:20
+	android:grantUriPermissions
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:96-130
+	android:authorities
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:19-70
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:71-95
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:97:131-180
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:13-115
+	android:resource
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:75-113
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:98:24-74
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:9-104:19
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:49-73
+	android:directBootAware
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:18-48
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:100:74-152
+meta-data#com.google.firebase.components:com.google.mlkit.nl.languageid.bundled.internal.ThickLanguageIdRegistrar
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:13-210
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:143-208
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:101:24-142
+meta-data#com.google.firebase.components:com.google.mlkit.nl.languageid.internal.LanguageIdRegistrar
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:13-197
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:130-195
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:102:24-129
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:13-195
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:128-193
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:103:24-127
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:9-195
+	android:authorities
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:19-79
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:80-104
+	android:initOrder
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:105-127
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:105:128-193
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:9-172
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:19-43
+	android:theme
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:111-170
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:106:44-110
+meta-data#com.google.android.gms.version
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:9-121
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:66-119
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:107:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:9-112:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	android:authorities
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:19-78
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:79-103
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:108:104-158
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:13-117
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:83-115
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:109:24-82
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:13-120
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:86-118
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:110:24-85
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:13-127
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:93-125
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:111:24-92
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:9-137
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:49-73
+	android:directBootAware
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:18-48
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:113:74-135
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:9-127:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:51-73
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:74-97
+	android:permission
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:162-206
+	android:directBootAware
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:19-50
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:114:98-161
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:115:13-117:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:116:17-90
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:116:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:118:13-120:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:119:17-84
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:119:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:121:13-123:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:122:17-87
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:122:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:124:13-126:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:125:17-94
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:125:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:9-130:19
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:18-42
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:128:43-133
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:13-123
+	android:value
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:102-121
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:129:24-101
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:9-206
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:18-42
+	android:permission
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:148-204
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:131:43-147
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:9-165
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:132:44-163
+provider#com.liulishuo.okdownload.OkDownloadProvider
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:9-172
+	android:authorities
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:19-86
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:87-111
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:133:112-170
+activity#com.pairip.licensecheck.LicenseActivity
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:9-100
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:19-43
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:134:44-98
+provider#com.pairip.licensecheck.LicenseContentProvider
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:9-197
+	android:authorities
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:19-108
+	android:exported
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:109-133
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:135:134-195
+uses-permission#com.android.vending.CHECK_LICENSE
+ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:138:5-72
+	android:name
+		ADDED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml:138:22-70
+uses-sdk
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4e41cfd688f0c663f7cc7298d2b06c3e\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\876c47a1e98bcc654a586ca74f37622c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\876c47a1e98bcc654a586ca74f37622c\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\49d889fc1887c427715b28b56f4feb01\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\49d889fc1887c427715b28b56f4feb01\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\1ad5d81293179a39a17ccecf7df9a6ef\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\1ad5d81293179a39a17ccecf7df9a6ef\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a3c38f13664bc9bc750bc9b5d2b7c47c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a3c38f13664bc9bc750bc9b5d2b7c47c\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\14159060809ec039e59443717bed714c\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\14159060809ec039e59443717bed714c\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\e0a2065095aec05d83dbd17451a568fe\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\e0a2065095aec05d83dbd17451a568fe\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\617b4bf024f4c49e1ee5a1d9ed3a3d1e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a4327bdc8d76c3be0313777fd3f04fea\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a4327bdc8d76c3be0313777fd3f04fea\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\004a91d40ef674e8a9041881d0892bf9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\004a91d40ef674e8a9041881d0892bf9\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\bc8a089edee3c523a789e6d71136d04a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\bc8a089edee3c523a789e6d71136d04a\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\43c5a4fd70bc6a275090b15148c5779f\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\43c5a4fd70bc6a275090b15148c5779f\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\507f6aa238e68a2a85a772a54dcaff36\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\507f6aa238e68a2a85a772a54dcaff36\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6cb4f1a4e2d7a49d63eacf3263be1b6d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6cb4f1a4e2d7a49d63eacf3263be1b6d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ed554cf0b5c4e377b6d739ff2bd04a2c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ed554cf0b5c4e377b6d739ff2bd04a2c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d7e00faa91751a1e8bb5d17313bc3867\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d7e00faa91751a1e8bb5d17313bc3867\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\7da6015f2e315352778965a01ea370c5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\7da6015f2e315352778965a01ea370c5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\82b716bb04b409ae7f45c8341828be72\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\82b716bb04b409ae7f45c8341828be72\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4f7377295bbe96dcb66ea90750e5c2ab\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4f7377295bbe96dcb66ea90750e5c2ab\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4dd976058ab551c98450c68700211767\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\4dd976058ab551c98450c68700211767\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8b2ba607ce66d61b3cbac4d59b506a88\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8b2ba607ce66d61b3cbac4d59b506a88\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\78b0f2748f1f50d2a51da4a60afe7561\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\78b0f2748f1f50d2a51da4a60afe7561\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\874c0d9ca8617ffd51ad6ff2eeb3dc0b\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\3ba994a04d275e1d5e4cca25eff7ee7a\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\3ba994a04d275e1d5e4cca25eff7ee7a\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\274a48a898e1f7a0b6b14a1021807346\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\274a48a898e1f7a0b6b14a1021807346\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\91c03094d821fa6efa5f7286946c0c9f\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\91c03094d821fa6efa5f7286946c0c9f\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\f7ed8c4f272f7e001688db113230bfba\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\f7ed8c4f272f7e001688db113230bfba\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\c455e6a7fd52285a19379706d2d16c78\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\c455e6a7fd52285a19379706d2d16c78\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a48ef1d7d65f226196a4e1d49211fa86\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\6efbfac4865fe5d6f0d962a1601ceddc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d45ae0677267ac768e93e67f5707fcb7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d45ae0677267ac768e93e67f5707fcb7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\8283203b80fa64dcee6eceaa080698e2\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\22ab40535af98e71f333a91f3f7f63e8\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\2f3fe81ab5e048dd94d77025733462ac\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\2f3fe81ab5e048dd94d77025733462ac\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d858d6b81468ab4ca87de4d07abebd23\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\d858d6b81468ab4ca87de4d07abebd23\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\b33dbef2c5bbb93030ccc8ef9bd834a7\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\9355af2da181140a0a373d93b30b8786\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\9355af2da181140a0a373d93b30b8786\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\0790d1fa59dc4d92dda0fdfb4cddc757\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\0790d1fa59dc4d92dda0fdfb4cddc757\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\a5c8e2c4a40dffd47c483d4b682cfd27\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\142ac30b886fadd1b7fe0a1c02749f78\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\142ac30b886fadd1b7fe0a1c02749f78\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\DrishtiVIsionAPP\app\src\main\AndroidManifest.xml
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+MERGED from [androidx.core:core:1.13.1] C:\Users\Rishabh Dhenkawat\.gradle\caches\transforms-4\ac7984e53138dab7554599c9a240ce7e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97

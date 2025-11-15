@@ -1,0 +1,28 @@
+.class public final synthetic Lcom/glasssutdio/wear/home/activity/AlbumSettingActivity$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
+    .locals 0
+
+    .line 0
+    invoke-static {p1, p2}, Lcom/glasssutdio/wear/home/activity/AlbumSettingActivity;->$r8$lambda$7XPF7Tf97AUmZ_llyGjzPvv7zJ4(Landroid/widget/CompoundButton;Z)V
+
+    return-void
+.end method

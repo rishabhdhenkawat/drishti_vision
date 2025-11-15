@@ -1,0 +1,7 @@
+*.zip
+cloning_test/brand-demo/
+build/
+.gradle/
+.idea/
+
+
